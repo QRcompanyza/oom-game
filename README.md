@@ -1,8 +1,8 @@
-# OOM — Dag 1: Padda Been!
+# Oom vs December
 
 **Live:** https://oom.qrclub.co.za
 
-A free retro (GBA-era) belt-scroll brawler, released as a KHC drop. December prices have come alive and Oom has had enough.
+**Oom vs December** is a free retro (GBA-era) belt-scroll brawler, released as a KHC drop. December prices have come alive and Oom has had enough.
 
 **Dag 1: Padda Been!** is a belt-scroll brawler on the main road to the Kafee, with The Till as the boss.
 **Dag Twee: Diepe Waters!** is an auto-scrolling swim at the beach (tap to frog-kick up, let go to sink) through the Shallows, the Shark Nets and a sunken DECEMBER+ wreck, with THE LOAN SHARK as the boss. It unlocks when you clear Dag 1. (An earlier tower-climber Dag 2 is shelved in `src/tower.js`.)
